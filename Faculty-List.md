@@ -1,5 +1,4 @@
-
-***
+Click any faculty member's name to see a list of projects for which they are currently accepting MSCSE students.
 
 | Faculty Member     | General Research Area   |
 | ----------------   | ----------------        |
