@@ -7,7 +7,7 @@
 
 | Faculty Member     | General Research Area   |
 | ----------------   | ----------------        |
-| Aaron Dingler      | Computer Architecture   |
+| [Aaron Dingler](https://github.com/adingler/test_mscse_projets/wiki/Aaron-Dingler's-Projects)      | Computer Architecture   |
 | Jane Cleland-Huang | Drones                  |
 | Bob the Builder    | Construction            |
 
