@@ -2,6 +2,7 @@
 You will build a 5-stage in-order RISC-V pipeline in a cave with a box of scraps. 
 
 Accepting students for Spring 2025
+
 Contact: [adingler@nd.edu](mailt:adingler@nd.edu)
 
 ***
@@ -9,6 +10,7 @@ Contact: [adingler@nd.edu](mailt:adingler@nd.edu)
 You will build a cache simulator in a cave with a box of scraps. 
 
 Accepting students for Spring 2025
+
 Contact: [adingler@nd.edu](mailt:adingler@nd.edu)
 
 ***
