@@ -5,7 +5,7 @@ Accepting students for Spring 2025
 
 Group website:[Drone Response](http://droneresponse.net/)
 
-Contact: [notreallyjanesemail@nd.edu](mailt:notreallyjanesemail@gmail.com)
+Contact: [notreallyjanesemail@nd.edu](mailto:notreallyjanesemail@gmail.com)
 
 ***
 
@@ -16,6 +16,6 @@ Accepting students for Spring 2025
 
 Group website:[Drone Response](http://droneresponse.net/)
 
-Contact: [notreallyjanesemail@nd.edu](mailt:notreallyjanesemail@gmail.com)
+Contact: [notreallyjanesemail@nd.edu](mailto:notreallyjanesemail@gmail.com)
 
 ***
